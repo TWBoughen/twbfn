@@ -50,6 +50,8 @@ ggp_sample = function(N, sigma, tau, beta, nu=NULL){
   ggp_tail_inv = approxfun(y,x)
   if(is.null(nu)){
     nu = N_mean/ggp_tail_vec(wmin, sigma, tau, beta)
+  }else{
+    N_mean = nu*ggp_tail_vec(wmin, sigma, tau, beta)
   }
   
   N = rpois(1,N_mean)
