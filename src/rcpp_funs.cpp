@@ -270,7 +270,7 @@ double ggp_tail(double x, double sigma, double tau,double beta){
   double p2 = -(tgamma_upper(1-sigma,beta*x) - pow(beta*x,-sigma)*exp(-beta*x))/sigma;
   
   return(
-    mult*(p1+p2)*sigma*(tau-1)
+    mult*(p1+p2)
   );
 }
 
