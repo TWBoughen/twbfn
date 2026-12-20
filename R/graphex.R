@@ -163,7 +163,7 @@ gg_mu = Vectorize(function(w, sigma, beta){
 }, vectorize.args = 'w')
 integrand_ggp = function(v,w, sigma, tau,beta){
   return(
-    -expm1(-2*w*v)*ggp_rho(v, sigma,tau, beta)
+    -expm1(-2*w*v)*ggp_rho(v, sigma,tau, beta)*sigma*(tau-1)
   )
 }
 ggp_mu = Vectorize(function(w, sigma,tau, beta){
@@ -220,7 +220,7 @@ integrand_ggp = function(v,w, sigma, tau,beta){
 }
 exp_integrand_ggp = function(w, j, nu, sigma, tau, beta){
   return(
-    pgamma(nu*ggp_mu(w, sigma, tau, beta), shape= j+1, scale=1)*ggp_rho_vec(w, sigma, tau, beta)
+    pgamma(nu*ggp_mu(w, sigma, tau, beta), shape= j+1, scale=1)*ggp_rho_vec(w, sigma, tau, beta)*sigma*(tau-1)
   )
 }
 #' @export
