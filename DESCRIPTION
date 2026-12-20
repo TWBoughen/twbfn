@@ -1,8 +1,8 @@
 Package: twbfn
 Type: Package
 Title: Functions for Thomas Boughen's PhD
-Version: 2.0
-Date: 2026-11-10
+Version: 2.1
+Date: 2026-12-20
 Author: Thomas W Boughen
 Maintainer: Thomas W Boughen <t.w.boughen1@newcastle.ac.uk>
 Description: This R package has been made in order to collect the functions that I have been using for sampling from certain network models and investigating their properties.
