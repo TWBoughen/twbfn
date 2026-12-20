@@ -285,7 +285,7 @@ double ggp_tail_invgrad(double x, double sigma, double tau,double beta){
 // [[Rcpp::export]]
 double ggp_rho(double x, double sigma, double tau, double beta){
   return(
-    pow(x,-1-sigma*tau)* boost::math::tgamma_lower(sigma*(tau-1),beta*x)/boost::math::tgamma(1-sigma)
+    sigma*(tau-1)*pow(x,-1-sigma*tau)* boost::math::tgamma_lower(sigma*(tau-1),beta*x)/boost::math::tgamma(1-sigma)
   );
 }
 
